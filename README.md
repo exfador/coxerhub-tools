@@ -2,15 +2,15 @@
 
 # Расширение для продавцов FunPay
 
-**[Скачать расширение](https://github.com/exfador/coxerhub-tools/releases/latest)** · [Установка](#установка) · [Обновление](#обновление) · [Данные](#безопасность-и-данные)
+**[<kbd>Скачать расширение</kbd>](https://github.com/exfador/coxerhub-tools/releases/latest)** · [<kbd>Установка</kbd>](#установка) · [<kbd>Обновление</kbd>](#обновление) · [<kbd>Данные</kbd>](#безопасность-и-данные)
 
 Редактируйте лоты списком, смотрите динамику продаж и находите переписку с покупателями прямо на FunPay. После установки откройте `funpay.com/tools` для настройки.
 
 ![Обзор интерфейса COXERHUB Tools](screenshots/01-overview.jpg)
 
-[Чат](#чат) · [Аналитика](#продажи-и-финансы) · [Лоты](#лоты) · [Оформление](#оформление)
+[<kbd>Чат</kbd>](#чат) · [<kbd>Аналитика</kbd>](#продажи-и-финансы) · [<kbd>Лоты</kbd>](#лоты) · [<kbd>Оформление</kbd>](#оформление)
 
-## Что изменилось в [версии 1.0.2](https://github.com/exfador/coxerhub-tools/releases/tag/v1.0.2)
+## Что изменилось в [<kbd>версии 1.0.2</kbd>](https://github.com/exfador/coxerhub-tools/releases/tag/v1.0.2)
 
 Чат открывается на последних сообщениях. Прокрутите переписку вверх, чтобы прочитать историю без автоматического возврата вниз.
 
@@ -76,7 +76,7 @@
 
 ## Установка
 
-Скачайте архив для своего браузера в разделе [Releases](https://github.com/exfador/coxerhub-tools/releases/latest).
+Скачайте архив для своего браузера в разделе [<kbd>Releases</kbd>](https://github.com/exfador/coxerhub-tools/releases/latest).
 
 ### Chrome, Edge, Opera, Яндекс Браузер, Brave
 
@@ -107,4 +107,4 @@
 - Для статистики использования на наш сервер раз в 12 часов уходят: ник и ID на FunPay, браузер, версия, тема и список включённых функций. Отключается в настройках: «О расширении» → «Статистика использования».
 - Перевод лотов (по кнопке) отправляет текст лота в Google Translate. Курсы валют загружаются с open.er-api.com.
 
-[Новости расширения](https://t.me/funpay_coxerhub) · [Работа с телефона через CXH FP](https://github.com/exfador/cxh-fp)
+[<kbd>Новости расширения</kbd>](https://t.me/funpay_coxerhub) · [<kbd>Работа с телефона через CXH FP</kbd>](https://github.com/exfador/cxh-fp)
