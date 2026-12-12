@@ -2,15 +2,15 @@
 
 # Расширение для продавцов FunPay
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-skachat-rasshirenie-3f82.svg" alt="Скачать расширение" align="middle">](https://github.com/exfador/coxerhub-tools/releases/latest) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-46a6.svg" alt="Установка" align="middle">](#установка) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovlenie-2866.svg" alt="Обновление" align="middle">](#обновление) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-dannye-c697.svg" alt="Данные" align="middle">](#безопасность-и-данные)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-skachat-rasshirenie-3f82.svg" alt="Скачать расширение" align="absmiddle">](https://github.com/exfador/coxerhub-tools/releases/latest) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-46a6.svg" alt="Установка" align="absmiddle">](#установка) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovlenie-2866.svg" alt="Обновление" align="absmiddle">](#обновление) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-dannye-c697.svg" alt="Данные" align="absmiddle">](#безопасность-и-данные)
 
 Редактируйте лоты списком, смотрите динамику продаж и находите переписку с покупателями прямо на FunPay. После установки откройте `funpay.com/tools` для настройки.
 
 ![Обзор интерфейса COXERHUB Tools](screenshots/01-overview.jpg)
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-chat-d3d1.svg" alt="Чат" align="middle">](#чат) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-analitika-c807.svg" alt="Аналитика" align="middle">](#продажи-и-финансы) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-loty-39aa.svg" alt="Лоты" align="middle">](#лоты) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-oformlenie-7e1e.svg" alt="Оформление" align="middle">](#оформление)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-chat-d3d1.svg" alt="Чат" align="absmiddle">](#чат) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-analitika-c807.svg" alt="Аналитика" align="absmiddle">](#продажи-и-финансы) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-loty-39aa.svg" alt="Лоты" align="absmiddle">](#лоты) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-oformlenie-7e1e.svg" alt="Оформление" align="absmiddle">](#оформление)
 
-## Что изменилось в [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-versii-1-0-2-503a.svg" alt="версии 1.0.2" align="middle">](https://github.com/exfador/coxerhub-tools/releases/tag/v1.0.2)
+## Что изменилось в [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-versii-1-0-2-503a.svg" alt="версии 1.0.2" align="absmiddle">](https://github.com/exfador/coxerhub-tools/releases/tag/v1.0.2)
 
 Чат открывается на последних сообщениях. Прокрутите переписку вверх, чтобы прочитать историю без автоматического возврата вниз.
 
@@ -76,7 +76,7 @@
 
 ## Установка
 
-Скачайте архив для своего браузера в разделе [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-releases-1ed7.svg" alt="Releases" align="middle">](https://github.com/exfador/coxerhub-tools/releases/latest).
+Скачайте архив для своего браузера в разделе [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-releases-1ed7.svg" alt="Releases" align="absmiddle">](https://github.com/exfador/coxerhub-tools/releases/latest).
 
 ### Chrome, Edge, Opera, Яндекс Браузер, Brave
 
@@ -107,4 +107,4 @@
 - Для статистики использования на наш сервер раз в 12 часов уходят: ник и ID на FunPay, браузер, версия, тема и список включённых функций. Отключается в настройках: «О расширении» → «Статистика использования».
 - Перевод лотов (по кнопке) отправляет текст лота в Google Translate. Курсы валют загружаются с open.er-api.com.
 
-[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-novosti-rasshireniya-9049.svg" alt="Новости расширения" align="middle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-cxh-fp-v-telegram-9a13.svg" alt="CXH FP в Telegram" align="middle">](https://github.com/exfador/cxh-fp)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-novosti-rasshireniya-9049.svg" alt="Новости расширения" align="absmiddle">](https://t.me/funpay_coxerhub) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-cxh-fp-v-telegram-9a13.svg" alt="CXH FP в Telegram" align="absmiddle">](https://github.com/exfador/cxh-fp)
