@@ -1,5 +1,3 @@
-![COXERHUB Tools](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-coxerhub-tools.png)
-
 # Расширение для продавцов FunPay
 
 [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-skachat-rasshirenie-3f82.svg" alt="Скачать расширение" align="absmiddle">](https://github.com/exfador/coxerhub-tools/releases/latest) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-ustanovka-46a6.svg" alt="Установка" align="absmiddle">](#установка) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-obnovlenie-2866.svg" alt="Обновление" align="absmiddle">](#обновление) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-dannye-c697.svg" alt="Данные" align="absmiddle">](#безопасность-и-данные)
